@@ -22,20 +22,21 @@ Cybersecurity, building practical tools, local AI systems, and slowly diving dee
 ---
 
 ### 🚧 What I'm Doing Right Now
-- 🧠 Building & refining **Pepper** — my personal local AI assistant (Qwen-based)
+
+- 🧠 Building & refining **Pepper** — my personal local AI assistant, PepperVA (Qwen-based)
 - 🔍 Expanding **aadi-osint-toolkit** with more legal public-data modules
-- 🛠️ Improving **Anvil** multitool
+- 🛠️ Improving **PepperVA** multitool
 - 📚 High school + exploring medical sector applications of tech
 - 💡 Working on unique ideas and shipping them
 
 ---
 
 ### 🧱 Things I've Built
-- **[Pepper](https://github.com/DrPhrma)** — Local AI assistant powered by Qwen that runs fully offline
+- **[PepperVA](https://drphrma.github.io/Project-PepperVA/)** — Local AI assistant powered by Qwen that runs fully offline
 - **[aadi-osint-toolkit](https://github.com/DrPhrma/aadi-osint-toolkit)** — Legal & educational OSINT toolkit (public data only)
 - **[AadiOS](https://github.com/DrPhrma/AadiOS)** — My personal portfolio site
-- **[Anvil](https://github.com/DrPhrma/Anvil)** — 19 pure HTML/CSS/JS tools, zero dependencies
-- **[PEPPER](https://github.com/DrPhrma/PEPPER)** — Platform for Extended Public Profile & Entity Research (OSINT)
+- **[Anvil](https://github.com/DrPhrma/Anvil)** — 19 pure HTML/CSS/JS tools, zero dependencies (tbh vibe coded)
+- **[PEPPER](https://github.com/DrPhrma/PEPPER)** — Platform for Extended Public Profile & Entity Research (OSINT) (vibe coded too)
 
 ---
 
@@ -50,7 +51,7 @@ Cybersecurity, building practical tools, local AI systems, and slowly diving dee
 **Cybersecurity & OSINT**  
 `Python tooling` `Public data investigation` `Educational OSINT`
 
-**Frontend & Tools**  
+**Used Frontend & Tools**  
 `Vite` `Vanilla JS` `React-ish patterns`
 
 ---
