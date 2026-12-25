@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T19:21:42.418Z",
+  "fetchedAt": "2026-12-25T19:25:11.699Z",
   "login": "DrPhrma",
   "name": "Aadi",
   "followers": 4,
@@ -2084,7 +2084,7 @@
     {
       "name": "Jupyter Notebook",
       "size": 646797,
-      "percent": 29.6
+      "percent": 29.5
     },
     {
       "name": "TypeScript",
@@ -2094,12 +2094,12 @@
     {
       "name": "Python",
       "size": 143494,
-      "percent": 6.6
+      "percent": 6.5
     },
     {
       "name": "JavaScript",
-      "size": 109732,
-      "percent": 5
+      "size": 113140,
+      "percent": 5.2
     },
     {
       "name": "CSS",
