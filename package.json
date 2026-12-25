@@ -1,0 +1,9 @@
+{
+  "name": "aadi-animated-github-readme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated, dual-theme SVG cards for a GitHub profile README",
+  "scripts": {"fetch": "node profile/fetch.mjs", "render": "node profile/render.mjs", "build": "npm run fetch && npm run render", "preview": "node preview-server.mjs"},
+  "engines": {"node": ">=20"}
+}

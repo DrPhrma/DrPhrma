@@ -1,0 +1,20 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const token = process.env.GITHUB_TOKEN;
+if (!token) { console.log('GITHUB_TOKEN is not set; skipping live GitHub fetch.'); process.exit(0); }
+const config = JSON.parse(await fs.readFile(new URL('./config.json', import.meta.url), 'utf8'));
+const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(first:100,ownerAffiliations:OWNER, orderBy:{field:UPDATED_AT,direction:DESC}){ totalCount nodes{name stargazerCount primaryLanguage{name color} languages(first:10,orderBy:SIZE){edges{size node{name color}}}} } contributionsCollection{ contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} } pullRequests(first:100,states:MERGED){totalCount} issues(first:100,states:CLOSED){totalCount} } }`;
+const res = await fetch('https://api.github.com/graphql', {method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify({query,variables:{login:config.githubUsername}})});
+if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`);
+const body=await res.json(); if(body.errors?.length) throw new Error(body.errors.map(e=>e.message).join('; '));
+const u=body.data?.user; if(!u) throw new Error(`GitHub user ${config.githubUsername} was not found.`);
+const commits = u.contributionsCollection.contributionCalendar.totalContributions;
+const stars = u.repositories.nodes.reduce((n,r)=>n+r.stargazerCount,0);
+const languages = {};
+for(const repo of u.repositories.nodes) for(const e of repo.languages.edges) languages[e.node.name]=(languages[e.node.name]||0)+e.size;
+const total=Object.values(languages).reduce((a,b)=>a+b,0)||1;
+const languagePercentages=Object.entries(languages).map(([name,size])=>({name,size,percent:Math.round(size/total*1000)/10})).sort((a,b)=>b.size-a.size);
+const data={fetchedAt:new Date().toISOString(),login:u.login,name:u.name,followers:u.followers.totalCount,repos:u.repositories.totalCount,stars,commits,pullRequests:u.pullRequests.totalCount,issues:u.issues.totalCount,calendar:u.contributionsCollection.contributionCalendar,languagePercentages};
+await fs.mkdir(new URL('./data/',import.meta.url),{recursive:true});
+await fs.writeFile(new URL('./data/github.json',import.meta.url),JSON.stringify(data,null,2));
+console.log(`Fetched public GitHub data for ${u.login}.`);

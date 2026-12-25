@@ -1,0 +1,4 @@
+import http from 'node:http'; import fs from 'node:fs/promises'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url)); const port=Number(process.env.PORT||4173);
+const mime={'.html':'text/html','.svg':'image/svg+xml','.css':'text/css','.js':'text/javascript','.json':'application/json','.jpg':'image/jpeg'};
+http.createServer(async(req,res)=>{try{let p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(p==='/')p='/preview.html';const file=path.resolve(root,'.'+p);if(!file.startsWith(root))throw Error('bad path');const data=await fs.readFile(file);res.writeHead(200,{'content-type':mime[path.extname(file)]||'application/octet-stream'});res.end(data);}catch{res.writeHead(404);res.end('Not found');}}).listen(port,()=>console.log(`Preview: http://localhost:${port}`));
