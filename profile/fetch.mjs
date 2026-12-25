@@ -3,7 +3,7 @@ import path from 'node:path';
 const token = process.env.GITHUB_TOKEN;
 if (!token) { console.log('GITHUB_TOKEN is not set; skipping live GitHub fetch.'); process.exit(0); }
 const config = JSON.parse(await fs.readFile(new URL('./config.json', import.meta.url), 'utf8'));
-const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(first:100,ownerAffiliations:OWNER, orderBy:{field:UPDATED_AT,direction:DESC}){ totalCount nodes{name stargazerCount primaryLanguage{name color} languages(first:10,orderBy:SIZE){edges{size node{name color}}}} } contributionsCollection{ contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} } pullRequests(first:100,states:MERGED){totalCount} issues(first:100,states:CLOSED){totalCount} } }`;
+const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(first:100,ownerAffiliations:OWNER, orderBy:{field:UPDATED_AT,direction:DESC}){ totalCount nodes{name stargazerCount primaryLanguage{name color} languages(first:10){edges{size node{name color}}}} } contributionsCollection{ contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} } pullRequests(first:100,states:MERGED){totalCount} issues(first:100,states:CLOSED){totalCount} } }`;
 const res = await fetch('https://api.github.com/graphql', {method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify({query,variables:{login:config.githubUsername}})});
 if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`);
 const body=await res.json(); if(body.errors?.length) throw new Error(body.errors.map(e=>e.message).join('; '));
