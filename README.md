@@ -3,16 +3,57 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/header.svg"><img src="profile/cards/light/header.svg" alt="Aadi pixel contribution profile header" width="1280" style="max-width:100%;height:auto"></picture>
 
+</div>
+
+<p align="center"><a href="#about">ABOUT</a> · <a href="#focus">FOCUS</a> · <a href="#exploring">EXPLORING</a> · <a href="#building">BUILDING</a> · <a href="#toolbox">TOOLBOX</a> · <a href="#projects">PROJECTS</a> · <a href="#activity">ACTIVITY</a> · <a href="#connect">CONNECT</a></p>
+
+<a id="about"></a>
+## 01 / ABOUT ME
+
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/about.svg"><img src="profile/cards/light/about.svg" alt="About me as a git log" width="1280" style="max-width:100%;height:auto"></picture>
+</div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stack.svg"><img src="profile/cards/light/stack.svg" alt="Technology stack" width="1280" style="max-width:100%;height:auto"></picture>
+<a id="focus"></a>
+## 02 / FOCUS AREAS
 
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/focus.svg"><img src="profile/cards/light/focus.svg" alt="Focus areas" width="1280" style="max-width:100%;height:auto"></picture>
+</div>
 
+<a id="exploring"></a>
+## 03 / CURRENTLY EXPLORING
+
+<details open><summary><strong>Learning & experimenting — expand or collapse</strong></summary>
+
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/exploring.svg"><img src="profile/cards/light/exploring.svg" alt="Currently exploring" width="1280" style="max-width:100%;height:auto"></picture>
+</div>
 
+</details>
+
+<a id="building"></a>
+## 04 / BUILDING NOW
+
+<details open><summary><strong>Active work — expand or collapse</strong></summary>
+
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/building.svg"><img src="profile/cards/light/building.svg" alt="Current projects and active work" width="1280" style="max-width:100%;height:auto"></picture>
+</div>
 
+</details>
+
+<a id="toolbox"></a>
+## 05 / TECHNOLOGY TOOLBOX
+
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stack.svg"><img src="profile/cards/light/stack.svg" alt="Technology stack" width="1280" style="max-width:100%;height:auto"></picture>
+</div>
+
+<a id="activity"></a>
+## 06 / GITHUB ACTIVITY
+
+<div align="center">
 <table><tr><td width="49%">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stats.svg"><img src="profile/cards/light/stats.svg" alt="GitHub statistics" width="630" style="max-width:100%;height:auto"></picture>
@@ -24,6 +65,11 @@
 </td></tr></table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/streak.svg"><img src="profile/cards/light/streak.svg" alt="Contribution calendar and streak" width="1280" style="max-width:100%;height:auto"></picture>
+
+</div>
+
+<a id="projects"></a>
+## 07 / FEATURED PROJECTS
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/projects-heading.svg"><img src="profile/cards/light/projects-heading.svg" alt="Selected projects" width="1280" style="max-width:100%;height:auto"></picture>
 
@@ -47,7 +93,13 @@
 
 </a></td></tr></table>
 
-<table><tr><td width="23%"><a href="https://github.com/DrPhrma"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-1.svg"><img src="profile/cards/light/link-1.svg" alt="GitHub link" width="290" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-2.svg"><img src="profile/cards/light/link-2.svg" alt="Instagram link" width="290" style="max-width:100%;height:auto"></picture></td><td width="23%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-3.svg"><img src="profile/cards/light/link-3.svg" alt="LinkedIn link" width="290" style="max-width:100%;height:auto"></picture></td><td width="23%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-4.svg"><img src="profile/cards/light/link-4.svg" alt="Email link" width="290" style="max-width:100%;height:auto"></picture></td></tr></table>
+<a id="connect"></a>
+## 08 / CONNECT
+
+<p align="center"><a href="https://github.com/DrPhrma">GitHub</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/aadivanquish/">Instagram</a> &nbsp; · &nbsp; <a href="mailto:aadi.in@protonmail.com">Email</a></p>
+
+<div align="center">
+<table><tr><td width="23%"><a href="https://github.com/DrPhrma"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-1.svg"><img src="profile/cards/light/link-1.svg" alt="GitHub link" width="290" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><a href="https://www.instagram.com/aadivanquish/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-2.svg"><img src="profile/cards/light/link-2.svg" alt="Instagram link" width="290" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-3.svg"><img src="profile/cards/light/link-3.svg" alt="LinkedIn link" width="290" style="max-width:100%;height:auto"></picture></td><td width="23%"><a href="mailto:aadi.in@protonmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-4.svg"><img src="profile/cards/light/link-4.svg" alt="Email link" width="290" style="max-width:100%;height:auto"></picture></a></td></tr></table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/footer.svg"><img src="profile/cards/light/footer.svg" alt="Git push status footer" width="1280" style="max-width:100%;height:auto"></picture>
 
