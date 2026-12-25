@@ -7,6 +7,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stack.svg"><img src="profile/cards/light/stack.svg" alt="Technology stack" width="1280" style="max-width:100%;height:auto"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/focus.svg"><img src="profile/cards/light/focus.svg" alt="Focus areas" width="1280" style="max-width:100%;height:auto"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/exploring.svg"><img src="profile/cards/light/exploring.svg" alt="Currently exploring" width="1280" style="max-width:100%;height:auto"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/building.svg"><img src="profile/cards/light/building.svg" alt="Current projects and active work" width="1280" style="max-width:100%;height:auto"></picture>
+
 <table><tr><td width="49%">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stats.svg"><img src="profile/cards/light/stats.svg" alt="GitHub statistics" width="630" style="max-width:100%;height:auto"></picture>
