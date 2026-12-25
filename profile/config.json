@@ -1,11 +1,20 @@
 {
   "githubUsername": "DrPhrma",
   "shortName": "AADI",
-  "role": "Student developer building AI tools, web apps & practical systems",
+  "role": "Developer • Student • AI",
   "location": "India",
   "accent": "#173B73",
   "photo": "assets/profile-photo.jpg",
-  "stack": ["Python", "JavaScript", "Node.js", "HTML5", "CSS3", "Git", "GitHub", "Ollama"],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "HTML5",
+    "CSS3",
+    "Git",
+    "GitHub",
+    "Ollama"
+  ],
   "about": [
     "Building PepperVA and shaping a connected set of developer tools.",
     "Learning AI application development, automation and secure software practices.",
@@ -13,15 +22,71 @@
     "Started building and publishing projects in 2024."
   ],
   "projects": [
-    {"name":"PepperVA","url":"https://github.com/DrPhrma/Project-PepperVA","description":"A local-first personal assistant built around Python and Ollama.","language":"Python","tags":["AI","Local-first","Assistant"]},
-    {"name":"AadiOS","url":"https://github.com/DrPhrma/AadiOS","description":"A personal hub bringing my tools and experiments together.","language":"HTML","tags":["Web","Portfolio","Hub"]},
-    {"name":"Anvil","url":"https://github.com/DrPhrma/Anvil","description":"A lightweight collection of practical, dependency-free utilities.","language":"JavaScript","tags":["Utilities","No-deps","Toolkit"]},
-    {"name":"PhotoEditor","url":"https://github.com/DrPhrma/PhotoEditor","description":"A browser-based photo editing project in my developer toolkit.","language":"JavaScript","tags":["Creative","Web","Editor"]}
+    {
+      "name": "PepperVA",
+      "url": "https://github.com/DrPhrma/Project-PepperVA",
+      "description": "A local-first personal assistant built around Python and Ollama.",
+      "language": "Python",
+      "tags": [
+        "AI",
+        "Local-first",
+        "Assistant"
+      ]
+    },
+    {
+      "name": "AadiOS",
+      "url": "https://github.com/DrPhrma/AadiOS",
+      "description": "A personal hub bringing my tools and experiments together.",
+      "language": "HTML",
+      "tags": [
+        "Web",
+        "Portfolio",
+        "Hub"
+      ]
+    },
+    {
+      "name": "Anvil",
+      "url": "https://github.com/DrPhrma/Anvil",
+      "description": "A lightweight collection of practical, dependency-free utilities.",
+      "language": "JavaScript",
+      "tags": [
+        "Utilities",
+        "No-deps",
+        "Toolkit"
+      ]
+    },
+    {
+      "name": "PhotoEditor",
+      "url": "https://github.com/DrPhrma/PhotoEditor",
+      "description": "A browser-based photo editing project in my developer toolkit.",
+      "language": "JavaScript",
+      "tags": [
+        "Creative",
+        "Web",
+        "Editor"
+      ]
+    }
   ],
   "links": [
-    {"label":"GitHub","url":"https://github.com/DrPhrma","kind":"github"},
-    {"label":"Instagram","url":"","kind":"instagram"},
-    {"label":"LinkedIn","url":"","kind":"linkedin"},
-    {"label":"Email","url":"","kind":"mail"}
+    {
+      "label": "GitHub",
+      "url": "https://github.com/DrPhrma",
+      "kind": "github"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "kind": "instagram"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "kind": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "",
+      "kind": "mail"
+    }
   ]
 }
