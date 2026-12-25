@@ -88,5 +88,22 @@
       "url": "",
       "kind": "mail"
     }
+  ],
+  "focusAreas": [
+    "Cybersecurity & OSINT",
+    "Local AI & AI applications",
+    "Full-stack development",
+    "Automation & practical tooling"
+  ],
+  "exploring": [
+    "Local LLMs and assistant architecture",
+    "Secure software practices",
+    "Workflow and LAN automation",
+    "Developer experience and UI systems"
+  ],
+  "buildingNow": [
+    "PepperVA — local-first personal AI assistant",
+    "AadiOS — personal developer hub",
+    "Anvil — dependency-free utility toolkit"
   ]
 }
