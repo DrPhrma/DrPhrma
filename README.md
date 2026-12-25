@@ -70,7 +70,8 @@
 
 </a></td></tr></table>
 
-<p align="center"></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/links-heading.svg"><img src="profile/cards/light/links-heading.svg" alt="Social and contact links" width="1280" style="max-width:100%;height:auto"></picture>
 
 <div align="center">
 <table><tr><td width="23%"><a href="https://github.com/DrPhrma"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-1.svg"><img src="profile/cards/light/link-1.svg" alt="GitHub link" width="290" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><a href="https://www.instagram.com/aadivanquish/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-2.svg"><img src="profile/cards/light/link-2.svg" alt="Instagram link" width="290" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-3.svg"><img src="profile/cards/light/link-3.svg" alt="LinkedIn link" width="290" style="max-width:100%;height:auto"></picture></td><td width="23%"><a href="mailto:aadi.in@protonmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-4.svg"><img src="profile/cards/light/link-4.svg" alt="Email link" width="290" style="max-width:100%;height:auto"></picture></a></td></tr></table>
