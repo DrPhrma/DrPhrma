@@ -1,0 +1,62 @@
+name: Build animated profile README
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+      - "profile/assets/**"
+      - "package.json"
+      - "package-lock.json"
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+      - "profile/assets/**"
+      - "package.json"
+      - "package-lock.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install pinned dependencies and create lockfile if needed
+        run: npm install --no-audit --no-fund
+      - name: Fetch JetBrains Mono font
+        run: |
+          mkdir -p profile/assets
+          curl -fsSL "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Regular.ttf" -o profile/assets/JetBrainsMono-Regular.ttf
+      - name: Build profile cards and README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run build
+      - name: Commit generated output and lockfile
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md package-lock.json profile/cards profile/data
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh animated profile README"
+            git push
+          fi
