@@ -2,6 +2,15 @@ name: Build animated profile README
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+      - "profile/assets/**"
+      - "package.json"
+      - "package-lock.json"
   schedule:
     - cron: "17 4 * * *"
   push:
@@ -42,6 +51,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run build
       - name: Commit generated output and lockfile
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
