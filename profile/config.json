@@ -24,46 +24,46 @@
   "projects": [
     {
       "name": "PepperVA",
-      "url": "https://github.com/DrPhrma/Project-PepperVA",
-      "description": "A local-first personal assistant built around Python and Ollama.",
+      "url": "https://pepperva.runs-on.dev",
+      "description": "A local-first personal AI assistant powered by Python and Ollama.",
       "language": "Python",
       "tags": [
-        "AI",
-        "Local-first",
+        "Local AI",
+        "Python",
         "Assistant"
       ]
     },
     {
       "name": "AadiOS",
-      "url": "https://github.com/DrPhrma/AadiOS",
-      "description": "A personal hub bringing my tools and experiments together.",
-      "language": "HTML",
+      "url": "https://drphrma.github.io/AadiOS/",
+      "description": "A personal portfolio and developer hub for projects, tools and experiments.",
+      "language": "Web",
       "tags": [
-        "Web",
         "Portfolio",
-        "Hub"
+        "Developer hub",
+        "Web"
+      ]
+    },
+    {
+      "name": "aadi-osint-toolkit",
+      "url": "https://github.com/DrPhrma/aadi-osint-toolkit",
+      "description": "A Python-based terminal toolkit for ethical, public-source OSINT research.",
+      "language": "Python",
+      "tags": [
+        "Python",
+        "Terminal",
+        "OSINT"
       ]
     },
     {
       "name": "Anvil",
       "url": "https://github.com/DrPhrma/Anvil",
-      "description": "A lightweight collection of practical, dependency-free utilities.",
+      "description": "A browser-based utility toolkit with 19 practical, dependency-free tools.",
       "language": "JavaScript",
       "tags": [
-        "Utilities",
-        "No-deps",
-        "Toolkit"
-      ]
-    },
-    {
-      "name": "PhotoEditor",
-      "url": "https://github.com/DrPhrma/PhotoEditor",
-      "description": "A browser-based photo editing project in my developer toolkit.",
-      "language": "JavaScript",
-      "tags": [
-        "Creative",
-        "Web",
-        "Editor"
+        "19 tools",
+        "No dependencies",
+        "Utilities"
       ]
     }
   ],
