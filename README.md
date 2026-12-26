@@ -50,27 +50,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/projects-heading.svg?v=projects-20261226"><img src="profile/cards/light/projects-heading.svg?v=projects-20261226" alt="Selected projects" width="1280" style="max-width:100%;height:auto"></picture>
 
-<table><tr><td width="49%" valign="top"><a href="https://pepperva.runs-on.dev">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-1.svg?v=projects-20261226"><img src="profile/cards/light/project-1.svg?v=projects-20261226" alt="PepperVA project" width="630" style="max-width:100%;height:auto"></picture>
-
-</a></td><td width="49%" valign="top"><a href="https://drphrma.github.io/AadiOS/">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-2.svg?v=projects-20261226"><img src="profile/cards/light/project-2.svg?v=projects-20261226" alt="AadiOS project" width="630" style="max-width:100%;height:auto"></picture>
-
-</a></td></tr></table>
-
-<table><tr><td width="49%" valign="top"><a href="https://github.com/DrPhrma/aadi-osint-toolkit">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-3.svg?v=projects-20261226"><img src="profile/cards/light/project-3.svg?v=projects-20261226" alt="aadi-osint-toolkit project" width="630" style="max-width:100%;height:auto"></picture>
-
-</a></td><td width="49%" valign="top"><a href="https://github.com/DrPhrma/Anvil">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-4.svg?v=projects-20261226"><img src="profile/cards/light/project-4.svg?v=projects-20261226" alt="Anvil project" width="630" style="max-width:100%;height:auto"></picture>
-
-</a></td></tr></table>
-
-
+<div align="center">\n<a href="https://pepperva.runs-on.dev" style="display:inline-block;width:49%;vertical-align:top;margin:0 0.25% 18px 0.25%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-1.svg?v=projects-20261226"><img src="profile/cards/light/project-1.svg?v=projects-20261226" alt="PepperVA project" width="100%" style="display:block;width:100%;height:auto"></picture></a><a href="https://drphrma.github.io/AadiOS/" style="display:inline-block;width:49%;vertical-align:top;margin:0 0.25% 18px 0.25%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-2.svg?v=projects-20261226"><img src="profile/cards/light/project-2.svg?v=projects-20261226" alt="AadiOS project" width="100%" style="display:block;width:100%;height:auto"></picture></a>\n</div>\n\n<div align="center">\n<a href="https://github.com/DrPhrma/aadi-osint-toolkit" style="display:inline-block;width:49%;vertical-align:top;margin:0 0.25% 18px 0.25%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-3.svg?v=projects-20261226"><img src="profile/cards/light/project-3.svg?v=projects-20261226" alt="aadi-osint-toolkit project" width="100%" style="display:block;width:100%;height:auto"></picture></a><a href="https://github.com/DrPhrma/Anvil" style="display:inline-block;width:49%;vertical-align:top;margin:0 0.25% 18px 0.25%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-4.svg?v=projects-20261226"><img src="profile/cards/light/project-4.svg?v=projects-20261226" alt="Anvil project" width="100%" style="display:block;width:100%;height:auto"></picture></a>\n</div>\n\n
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/links-heading.svg?v=projects-20261226"><img src="profile/cards/light/links-heading.svg?v=projects-20261226" alt="Social and contact links" width="1280" style="max-width:100%;height:auto"></picture>
 
 <div align="center">
