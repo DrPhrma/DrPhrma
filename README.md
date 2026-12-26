@@ -50,23 +50,23 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/projects-heading.svg"><img src="profile/cards/light/projects-heading.svg" alt="Selected projects" width="1280" style="max-width:100%;height:auto"></picture>
 
-<table><tr><td width="49%" valign="top"><a href="https://github.com/DrPhrma/Project-PepperVA">
+<table><tr><td width="49%" valign="top"><a href="https://pepperva.runs-on.dev">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-1.svg"><img src="profile/cards/light/project-1.svg" alt="PepperVA project" width="630" style="max-width:100%;height:auto"></picture>
 
-</a></td><td width="49%" valign="top"><a href="https://github.com/DrPhrma/AadiOS">
+</a></td><td width="49%" valign="top"><a href="https://drphrma.github.io/AadiOS/">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-2.svg"><img src="profile/cards/light/project-2.svg" alt="AadiOS project" width="630" style="max-width:100%;height:auto"></picture>
 
 </a></td></tr></table>
 
-<table><tr><td width="49%" valign="top"><a href="https://github.com/DrPhrma/Anvil">
+<table><tr><td width="49%" valign="top"><a href="https://github.com/DrPhrma/aadi-osint-toolkit">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-3.svg"><img src="profile/cards/light/project-3.svg" alt="Anvil project" width="630" style="max-width:100%;height:auto"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-3.svg"><img src="profile/cards/light/project-3.svg" alt="aadi-osint-toolkit project" width="630" style="max-width:100%;height:auto"></picture>
 
-</a></td><td width="49%" valign="top"><a href="https://github.com/DrPhrma/PhotoEditor">
+</a></td><td width="49%" valign="top"><a href="https://github.com/DrPhrma/Anvil">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-4.svg"><img src="profile/cards/light/project-4.svg" alt="PhotoEditor project" width="630" style="max-width:100%;height:auto"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-4.svg"><img src="profile/cards/light/project-4.svg" alt="Anvil project" width="630" style="max-width:100%;height:auto"></picture>
 
 </a></td></tr></table>
 
