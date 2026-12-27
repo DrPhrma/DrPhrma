@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:02:03.941Z",
+  "fetchedAt": "2026-12-27T11:13:06.711Z",
   "login": "DrPhrma",
   "name": "Aadi",
   "followers": 4,
@@ -11,45 +11,6 @@
   "calendar": {
     "totalContributions": 239,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-21",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-22",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-23",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-24",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-25",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-26",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-27",
-            "contributionCount": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2075,6 +2036,15 @@
             "date": "2026-12-26",
             "contributionCount": 42,
             "color": "#216e39"
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-27",
+            "contributionCount": 0,
+            "color": "#ebedf0"
           }
         ]
       }
