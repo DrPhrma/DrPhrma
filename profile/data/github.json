@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-27T11:13:06.711Z",
+  "fetchedAt": "2026-12-28T13:16:44.307Z",
   "login": "DrPhrma",
   "name": "Aadi",
   "followers": 4,
   "repos": 10,
   "stars": 2,
-  "commits": 239,
-  "pullRequests": 1,
+  "commits": 258,
+  "pullRequests": 4,
   "issues": 0,
   "calendar": {
-    "totalContributions": 239,
+    "totalContributions": 258,
     "weeks": [
       {
         "contributionDays": [
@@ -2043,8 +2043,13 @@
         "contributionDays": [
           {
             "date": "2026-12-27",
-            "contributionCount": 0,
-            "color": "#ebedf0"
+            "contributionCount": 9,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-28",
+            "contributionCount": 10,
+            "color": "#9be9a8"
           }
         ]
       }
@@ -2053,18 +2058,18 @@
   "languagePercentages": [
     {
       "name": "HTML",
-      "size": 777505,
-      "percent": 35.4
+      "size": 778279,
+      "percent": 35
     },
     {
       "name": "Jupyter Notebook",
       "size": 646797,
-      "percent": 29.5
+      "percent": 29.1
     },
     {
       "name": "TypeScript",
       "size": 403735,
-      "percent": 18.4
+      "percent": 18.2
     },
     {
       "name": "Python",
@@ -2073,13 +2078,13 @@
     },
     {
       "name": "JavaScript",
-      "size": 117523,
-      "percent": 5.4
+      "size": 141598,
+      "percent": 6.4
     },
     {
       "name": "CSS",
       "size": 107079,
-      "percent": 4.9
+      "percent": 4.8
     }
   ]
 }
